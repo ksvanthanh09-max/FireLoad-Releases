@@ -11,7 +11,7 @@ Add-in tính toán tải trọng cháy cho AutoCAD 2020 – 2027 (bản đầy �
 | [FireLoad-CaiDat-0.3.0.exe](FireLoad-CaiDat-0.3.0.exe?raw=true) | Bộ cài phiên bản 0.3.0 (6 MB) |
 | [HuongDanSuDung-FireLoad.pdf](HuongDanSuDung-FireLoad.pdf?raw=true) | Hướng dẫn sử dụng (27 trang) |
 
-Mã kiểm tra SHA-256 của bộ cài: `5c65e57d15bf288bee7e1c4b81ee5b73f0eca95c053b130814c6a61efd07d526`
+Mã kiểm tra SHA-256 của bộ cài: `9adeee900d394e51750406a883cb4dd5bd9c30dbc4b968c85c9603bb54be6980`
 
 ## Cài đặt và kích hoạt
 
@@ -21,3 +21,9 @@ Mã kiểm tra SHA-256 của bộ cài: `5c65e57d15bf288bee7e1c4b81ee5b73f0eca95
 4. Dán key vào ô, bấm **Kích hoạt**.
 
 Mỗi key dùng cho một máy. Chi tiết xem trong hướng dẫn sử dụng.
+
+## Cập nhật
+
+Add-in tự kiểm tra bản mới mỗi ngày một lần khi mở `PCCC_FIRELOAD` và báo ở góc màn hình; bấm **Cập nhật ngay** để tải, bản mới tự cài khi đóng AutoCAD. Muốn kiểm tra ngay, gõ lệnh `PCCC_FIRELOAD_CAPNHAT`.
+
+Các tệp `update.json` và `FireLoad-0.3.0.zip` trong kho này phục vụ việc cập nhật tự động, không cần tải tay.
