@@ -8,14 +8,14 @@ Add-in tính toán tải trọng cháy cho AutoCAD 2020 – 2027 (bản đầy �
 
 | Tệp | Nội dung |
 |---|---|
-| [FireLoad-CaiDat-0.3.1.exe](FireLoad-CaiDat-0.3.1.exe?raw=true) | Bộ cài phiên bản 0.3.1 (17 MB, đã kèm thư viện nhiệt trị 7.864 bản ghi) |
-| [HuongDanSuDung-FireLoad.pdf](HuongDanSuDung-FireLoad.pdf?raw=true) | Hướng dẫn sử dụng (31 trang) |
+| [FireLoad-CaiDat-0.3.2.exe](FireLoad-CaiDat-0.3.2.exe?raw=true) | Bộ cài phiên bản 0.3.2 (17 MB, đã kèm thư viện nhiệt trị 7.864 bản ghi) |
+| [HuongDanSuDung-FireLoad.pdf](HuongDanSuDung-FireLoad.pdf?raw=true) | Hướng dẫn sử dụng (39 trang) |
 
-Mã kiểm tra SHA-256 của bộ cài: `73651fa7be169a961ed7519c91a3e46c94fa154ef6d9cd1f3a4fba9a97dcdd76`
+Mã kiểm tra SHA-256 của bộ cài: `967425d5059623f1c0a908db428e883298e39509a7ada00ce1071b4d60f1f583`
 
 ## Cài đặt và kích hoạt
 
-1. Đóng AutoCAD, chạy `FireLoad-CaiDat-0.3.1.exe` rồi bấm **Cài đặt**. Nếu Windows SmartScreen cảnh báo, bấm **Thông tin bổ sung** → **Vẫn chạy**.
+1. Đóng AutoCAD, chạy `FireLoad-CaiDat-0.3.2.exe` rồi bấm **Cài đặt**. Nếu Windows SmartScreen cảnh báo, bấm **Thông tin bổ sung** → **Vẫn chạy**.
 2. Mở AutoCAD, gõ lệnh `PCCC_FIRELOAD`. Cửa sổ kích hoạt hiện **mã máy**; bấm **Sao chép**.
 3. Gửi mã máy kèm tên người dùng hoặc công ty cho nhà cung cấp để nhận key.
 4. Dán key vào ô, bấm **Kích hoạt**.
